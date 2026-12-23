@@ -1,0 +1,23 @@
+# Optional "Purchase Order" input in checkout (after the contact section).
+# Writes cart metafield custom.purchase_order; the ORDER metafield definition
+# custom.purchase_order (max 15, ^[A-Za-z0-9]{1,15}$) has cartToOrderCopyable
+# on, so Shopify copies it to the order. Needs the app's write_orders scope.
+api_version = "2026-10"
+
+[[extensions]]
+name = "Purchase Order"
+handle = "purchase-order-checkout"
+uid = "0a78fa67-27ef-8e76-ddb8-8efccf33328f3fe56d6c"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/PurchaseOrder.jsx"
+target = "purchase.checkout.contact.render-after"
+
+[extensions.capabilities]
+api_access = false
+
+[[extensions.metafields]]
+namespace = "custom"
+key = "purchase_order"
+owner_type = "CART"

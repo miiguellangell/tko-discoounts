@@ -1,0 +1,646 @@
+{
+  "payload": {
+    "export": "cart-validations-generate-run",
+    "target": "cart.validations.generate.run",
+    "input": {
+      "buyerJourney": {
+        "step": "CHECKOUT_INTERACTION"
+      },
+      "localization": {
+        "language": {
+          "isoCode": "ES"
+        }
+      },
+      "cart": {
+        "lines": [
+          {
+            "job": {
+              "value": "J1"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-1"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J2"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-2"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J3"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-3"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J4"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-4"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J5"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-5"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J6"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-6"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J7"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-7"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J8"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-8"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J9"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-9"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J10"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-10"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J11"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-11"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J12"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-12"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J13"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-13"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J14"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-14"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J15"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-15"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J16"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-16"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J17"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-17"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J18"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-18"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J19"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-19"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J20"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-20"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J21"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-21"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J22"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-22"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J23"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-23"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J24"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-24"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J25"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-25"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J26"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-26"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J27"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-27"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J28"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-28"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J29"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-29"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J30"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-30"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J31"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-31"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J32"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-32"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J33"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-33"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J34"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-34"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J35"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-35"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J36"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-36"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "validationAdd": {
+            "errors": [
+              {
+                "message": "Las \u00f3rdenes tienen un l\u00edmite de 35 \u00edtems. Tu carrito tiene 36: quita 1 para pagar, o haz una segunda orden.",
+                "target": "$.cart"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

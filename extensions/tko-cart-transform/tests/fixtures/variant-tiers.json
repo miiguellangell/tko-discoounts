@@ -1,0 +1,184 @@
+{
+  "payload": {
+    "export": "cart-transform-run",
+    "target": "cart.transform.run",
+    "input": {
+      "cart": {
+        "buyerIdentity": null,
+        "lines": [
+          {
+            "id": "gid://shopify/CartLine/1",
+            "quantity": 48,
+            "cost": {
+              "amountPerQuantity": {
+                "amount": "0.77"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/111",
+              "title": "16 / Basic / 1 Color",
+              "variantQuantityDiscounts": {
+                "jsonValue": {
+                  "type": "fixed_price",
+                  "breaks": [
+                    [
+                      24,
+                      0.74
+                    ],
+                    [
+                      32,
+                      0.7
+                    ],
+                    [
+                      48,
+                      0.67
+                    ],
+                    [
+                      72,
+                      0.65
+                    ]
+                  ]
+                }
+              },
+              "product": {
+                "id": "gid://shopify/Product/901",
+                "quantityDiscounts": {
+                  "jsonValue": {
+                    "options": [
+                      "Area (in²)",
+                      "Shape",
+                      "Colors"
+                    ],
+                    "rules": [
+                      {
+                        "type": "percentage",
+                        "breaks": [
+                          [
+                            24,
+                            50
+                          ]
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/CartLine/2",
+            "quantity": 30,
+            "cost": {
+              "amountPerQuantity": {
+                "amount": "4.0"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/112",
+              "title": "18 / Basic / 1 Color",
+              "variantQuantityDiscounts": null,
+              "product": {
+                "id": "gid://shopify/Product/901",
+                "quantityDiscounts": {
+                  "jsonValue": {
+                    "options": [
+                      "Area (in²)",
+                      "Shape",
+                      "Colors"
+                    ],
+                    "rules": [
+                      {
+                        "type": "percentage",
+                        "breaks": [
+                          [
+                            24,
+                            50
+                          ]
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/CartLine/3",
+            "quantity": 12,
+            "cost": {
+              "amountPerQuantity": {
+                "amount": "0.77"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/111",
+              "title": "16 / Basic / 1 Color",
+              "variantQuantityDiscounts": {
+                "jsonValue": {
+                  "type": "fixed_price",
+                  "breaks": [
+                    [
+                      24,
+                      0.74
+                    ],
+                    [
+                      32,
+                      0.7
+                    ],
+                    [
+                      48,
+                      0.67
+                    ],
+                    [
+                      72,
+                      0.65
+                    ]
+                  ]
+                }
+              },
+              "product": {
+                "id": "gid://shopify/Product/901",
+                "quantityDiscounts": null
+              }
+            }
+          }
+        ]
+      },
+      "shop": {
+        "shippingProtection": null
+      },
+      "presentmentCurrencyRate": "1.0"
+    },
+    "output": {
+      "operations": [
+        {
+          "lineUpdate": {
+            "cartLineId": "gid://shopify/CartLine/1",
+            "price": {
+              "adjustment": {
+                "fixedPricePerUnit": {
+                  "amount": "0.67"
+                }
+              }
+            }
+          }
+        },
+        {
+          "lineUpdate": {
+            "cartLineId": "gid://shopify/CartLine/2",
+            "price": {
+              "adjustment": {
+                "fixedPricePerUnit": {
+                  "amount": "2.00"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

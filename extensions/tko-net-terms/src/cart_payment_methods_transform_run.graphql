@@ -1,0 +1,23 @@
+query CartPaymentMethodsTransformRunInput {
+  cart {
+    buyerIdentity {
+      customer {
+        hasTags(
+          tags: [
+            "net5", "Net5", "NET5"
+            "net15", "Net15", "NET15"
+            "net30", "Net30", "NET30"
+            "net60", "Net60", "NET60"
+          ]
+        ) {
+          tag
+          hasTag
+        }
+      }
+    }
+  }
+  paymentMethods {
+    id
+    name
+  }
+}

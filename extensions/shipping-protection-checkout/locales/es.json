@@ -1,0 +1,5 @@
+{
+  "label": "Protección de envío ({{amount}})",
+  "description": "Cubre pérdida, robo o daño durante el transporte.",
+  "error": "No pudimos actualizar la protección de envío. Inténtalo de nuevo."
+}

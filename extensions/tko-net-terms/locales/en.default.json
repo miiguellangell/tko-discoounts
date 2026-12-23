@@ -1,0 +1,4 @@
+{
+  "name": "TKO net terms",
+  "description": "Shows the Net5 / Net15 / Net30 / Net60 payment methods only to customers with the matching tag (net5, net15, net30, net60)."
+}

@@ -1,0 +1,7 @@
+{
+  "purchaseOrder": {
+    "label": "Purchase Order (optional)",
+    "details": "Up to 15 letters and numbers.",
+    "error": "We couldn't save the Purchase Order. Please try again."
+  }
+}

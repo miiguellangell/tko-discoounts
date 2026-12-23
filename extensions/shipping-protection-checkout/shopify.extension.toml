@@ -1,0 +1,26 @@
+# Shipping Protection toggle in checkout. Adds/removes the "shipping-protection"
+# product line; the Cart Transform (extensions/tko-cart-transform) prices it
+# from the same shop metafield (2% of the rest of the cart if >= $100, else $0.98).
+api_version = "2026-10"
+
+[[extensions]]
+name = "Shipping Protection"
+handle = "shipping-protection-checkout"
+type = "ui_extension"
+uid = "6fde93ba-7ded-5b57-59f2-1fcad6626de1c4e30f41"
+
+# Right after the shipping methods.
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.shipping-option-list.render-after"
+
+[extensions.capabilities]
+api_access = false
+
+# {"variant_id": "...", "percent": 2, "threshold": 100, "minimum": 0.98}
+# written by tko-utils/create_shipping_protection.py
+[[extensions.metafields]]
+namespace = "tko"
+key = "shipping_protection"
+owner_type = "SHOP"
+

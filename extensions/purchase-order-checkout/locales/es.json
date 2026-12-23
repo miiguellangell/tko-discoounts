@@ -1,0 +1,7 @@
+{
+  "purchaseOrder": {
+    "label": "Orden de compra (opcional)",
+    "details": "Hasta 15 letras y números.",
+    "error": "No pudimos guardar la orden de compra. Inténtalo de nuevo."
+  }
+}

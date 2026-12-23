@@ -1,0 +1,89 @@
+{
+  "payload": {
+    "export": "cart-validations-generate-run",
+    "target": "cart.validations.generate.run",
+    "input": {
+      "buyerJourney": {
+        "step": "CHECKOUT_COMPLETION"
+      },
+      "localization": {
+        "language": {
+          "isoCode": "EN"
+        }
+      },
+      "cart": {
+        "lines": [
+          {
+            "job": {
+              "value": "J1"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": true,
+                "transfers": false,
+                "handle": "product-1"
+              }
+            }
+          },
+          {
+            "job": {
+              "value": "J2"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": true,
+                "handle": "product-2"
+              }
+            }
+          },
+          {
+            "job": null,
+            "legacyJob": null,
+            "parentJob": {
+              "value": "J1"
+            },
+            "parentRelationship": {
+              "parent": {
+                "id": "gid://shopify/CartLine/1"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": true,
+                "patches": false,
+                "transfers": false,
+                "handle": "service-fee"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "validationAdd": {
+            "errors": [
+              {
+                "message": "Patches and transfers need separate orders: remove one or the other from your cart to check out.",
+                "target": "$.cart"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

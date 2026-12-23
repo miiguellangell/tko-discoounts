@@ -1,0 +1,39 @@
+{
+  "payload": {
+    "export": "cart-transform-run",
+    "target": "cart.transform.run",
+    "input": {
+      "cart": {
+        "buyerIdentity": null,
+        "lines": [
+          {
+            "id": "gid://shopify/CartLine/1",
+            "quantity": 500,
+            "cost": {
+              "amountPerQuantity": {
+                "amount": "4.0"
+              }
+            },
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "id": "gid://shopify/ProductVariant/111",
+              "title": "Default Title",
+              "variantQuantityDiscounts": null,
+              "product": {
+                "id": "gid://shopify/Product/901",
+                "quantityDiscounts": null
+              }
+            }
+          }
+        ]
+      },
+      "shop": {
+        "shippingProtection": null
+      },
+      "presentmentCurrencyRate": "1.0"
+    },
+    "output": {
+      "operations": []
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "payload": {
+    "export": "cart-payment-methods-transform-run",
+    "target": "cart.payment-methods.transform.run",
+    "input": {
+      "cart": {
+        "buyerIdentity": {
+          "customer": {
+            "hasTags": [
+              {
+                "tag": "net5",
+                "hasTag": true
+              },
+              {
+                "tag": "Net5",
+                "hasTag": true
+              },
+              {
+                "tag": "NET5",
+                "hasTag": true
+              },
+              {
+                "tag": "net15",
+                "hasTag": false
+              },
+              {
+                "tag": "Net15",
+                "hasTag": false
+              },
+              {
+                "tag": "NET15",
+                "hasTag": false
+              },
+              {
+                "tag": "net30",
+                "hasTag": false
+              },
+              {
+                "tag": "Net30",
+                "hasTag": false
+              },
+              {
+                "tag": "NET30",
+                "hasTag": false
+              },
+              {
+                "tag": "net60",
+                "hasTag": false
+              },
+              {
+                "tag": "Net60",
+                "hasTag": false
+              },
+              {
+                "tag": "NET60",
+                "hasTag": false
+              }
+            ]
+          }
+        }
+      },
+      "paymentMethods": [
+        {
+          "id": "gid://shopify/PaymentCustomizationPaymentMethod/1",
+          "name": "(for testing) Bogus Gateway"
+        },
+        {
+          "id": "gid://shopify/PaymentCustomizationPaymentMethod/2",
+          "name": "Net 5"
+        },
+        {
+          "id": "gid://shopify/PaymentCustomizationPaymentMethod/3",
+          "name": "Net 15"
+        },
+        {
+          "id": "gid://shopify/PaymentCustomizationPaymentMethod/4",
+          "name": "Net 30"
+        },
+        {
+          "id": "gid://shopify/PaymentCustomizationPaymentMethod/5",
+          "name": "Net 60"
+        }
+      ]
+    },
+    "output": {
+      "operations": [
+        {
+          "paymentMethodHide": {
+            "paymentMethodId": "gid://shopify/PaymentCustomizationPaymentMethod/3"
+          }
+        },
+        {
+          "paymentMethodHide": {
+            "paymentMethodId": "gid://shopify/PaymentCustomizationPaymentMethod/4"
+          }
+        },
+        {
+          "paymentMethodHide": {
+            "paymentMethodId": "gid://shopify/PaymentCustomizationPaymentMethod/5"
+          }
+        }
+      ]
+    }
+  }
+}

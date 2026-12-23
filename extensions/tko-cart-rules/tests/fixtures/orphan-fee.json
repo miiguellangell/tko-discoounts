@@ -1,0 +1,81 @@
+{
+  "payload": {
+    "export": "cart-validations-generate-run",
+    "target": "cart.validations.generate.run",
+    "input": {
+      "buyerJourney": {
+        "step": "CHECKOUT_COMPLETION"
+      },
+      "localization": {
+        "language": {
+          "isoCode": "EN"
+        }
+      },
+      "cart": {
+        "lines": [
+          {
+            "job": {
+              "value": "J1"
+            },
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": false,
+                "patches": false,
+                "transfers": false,
+                "handle": "product-1"
+              }
+            }
+          },
+          {
+            "job": null,
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": true,
+                "patches": false,
+                "transfers": false,
+                "handle": "service-fee"
+              }
+            }
+          },
+          {
+            "job": null,
+            "legacyJob": null,
+            "parentJob": null,
+            "parentRelationship": null,
+            "merchandise": {
+              "__typename": "ProductVariant",
+              "product": {
+                "hiddenLine": true,
+                "patches": false,
+                "transfers": false,
+                "handle": "shipping-protection"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "output": {
+      "operations": [
+        {
+          "validationAdd": {
+            "errors": [
+              {
+                "message": "Your cart has a service fee without its product. Go back to your cart to update it, then check out again.",
+                "target": "$.cart"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "label": "Shipping Protection ({{amount}})",
+  "description": "Covers loss, theft or damage in transit.",
+  "error": "We couldn't update Shipping Protection. Please try again."
+}

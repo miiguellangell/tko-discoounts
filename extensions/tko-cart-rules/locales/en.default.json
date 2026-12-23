@@ -1,0 +1,4 @@
+{
+  "name": "TKO cart rules",
+  "description": "Blocks checkout when the cart has more than 35 lines (Jobs) or mixes patches and transfers. Lines of products tagged hidde-product (fees, shipping protection) don't count."
+}

@@ -1,0 +1,42 @@
+query CartTransformRunInput {
+  cart {
+    buyerIdentity {
+      customer {
+        specialDiscounts: metafield(namespace: "tko", key: "special_discounts") {
+          jsonValue
+        }
+      }
+    }
+    lines {
+      id
+      quantity
+      cost {
+        amountPerQuantity {
+          amount
+        }
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          id
+          title
+          variantQuantityDiscounts: metafield(namespace: "tko", key: "quantity_discounts") {
+            jsonValue
+          }
+          product {
+            id
+            quantityDiscounts: metafield(namespace: "tko", key: "quantity_discounts") {
+              jsonValue
+            }
+          }
+        }
+      }
+    }
+  }
+  shop {
+    shippingProtection: metafield(namespace: "tko", key: "shipping_protection") {
+      jsonValue
+    }
+  }
+  presentmentCurrencyRate
+}

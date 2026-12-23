@@ -1,0 +1,39 @@
+query CartValidationsGenerateRunInput {
+  buyerJourney {
+    step
+  }
+  localization {
+    language {
+      isoCode
+    }
+  }
+  cart {
+    lines {
+      job: attribute(key: "Job") {
+        value
+      }
+      legacyJob: attribute(key: "_Job") {
+        value
+      }
+      parentJob: attribute(key: "_Parent Job") {
+        value
+      }
+      parentRelationship {
+        parent {
+          id
+        }
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          product {
+            handle
+            hiddenLine: hasAnyTag(tags: ["hidde-product"])
+            patches: hasAnyTag(tags: ["Patches", "patches"])
+            transfers: hasAnyTag(tags: ["transfer", "transfers", "Transfer", "Transfers"])
+          }
+        }
+      }
+    }
+  }
+}
