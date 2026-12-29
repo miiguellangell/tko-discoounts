@@ -1,3 +1,4 @@
 {
-  "purchase.checkout.shipping-option-list.render-after": {}
+  "purchase.checkout.shipping-option-list.render-after": {},
+  "purchase.checkout.pickup-location-list.render-after": {}
 }

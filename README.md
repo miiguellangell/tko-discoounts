@@ -60,5 +60,16 @@ choice, so the next visit to checkout adds it again. It's hidden when the checko
 accelerated checkouts). Place it in the checkout editor (Settings → Checkout →
 Customize) after deploying.
 
+The block setting "Products without Shipping Protection" takes numeric product
+IDs separated by commas. When the cart only has those products, protection isn't
+offered and is removed if present. Mixed carts are charged as usual, on the
+whole subtotal.
+
+With store pickup it isn't offered either. TKO's pickup is a regular shipping
+rate from "TKO Sales Rates" (code 40009, "Pick up at Pompano Beach, FL"), so
+it's recognized by that code or by "Pick up" in the title. Lines that don't ship
+(service fees) form a second delivery group, which is ignored. Native store
+pickup is covered too, through the pickup location list target.
+
 The theme removes the protection line when the buyer goes back to the store,
 so it's only ever chosen in checkout.

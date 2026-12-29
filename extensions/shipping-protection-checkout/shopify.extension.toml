@@ -14,8 +14,21 @@ uid = "6fde93ba-7ded-5b57-59f2-1fcad6626de1c4e30f41"
 module = "./src/Checkout.jsx"
 target = "purchase.checkout.shipping-option-list.render-after"
 
+# With store pickup the shipping list isn't rendered; this one removes the line.
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.checkout.pickup-location-list.render-after"
+
 [extensions.capabilities]
 api_access = false
+
+# Edited in the checkout editor, on the Shipping Protection block.
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "excluded_product_ids"
+type = "single_line_text_field"
+name = "Products without Shipping Protection"
+description = "Product IDs separated by commas. No protection is charged when the cart only has these products."
 
 # {"variant_id": "...", "percent": 2, "threshold": 100, "minimum": 0.98}
 # written by tko-utils/create_shipping_protection.py
